@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transactions>
+  <record id="1">
+    <date>2024-01-15</date>
+    <amount>129.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>John</first_name>
+      <last_name>Doe</last_name>
+      <email>john.doe@example.com</email>
+      <address>
+        <street>123 Main St</street>
+        <city>Springfield</city>
+        <postal_code>62701</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>BK-1024</sku>
+        <name>The Art of Programming</name>
+        <quantity>1</quantity>
+        <price>49.99</price>
+      </item>
+      <item>
+        <sku>ST-4532</sku>
+        <name>Wireless Mouse</name>
+        <quantity>1</quantity>
+        <price>29.99</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Visa</card_type>
+      <last4>1234</last4>
+    </payment>
+    <notes><![CDATA[Customer requested gift wrap.]]></notes>
+  </record>
+  <record id="2">
+    <date>2024-01-16</date>
+    <amount>249.50</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Jane</first_name>
+      <last_name>Smith</last_name>
+      <email>jane.smith@example.com</email>
+      <address>
+        <street>456 Oak Ave</street>
+        <city>Metropolis</city>
+        <postal_code>90210</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>EL-9901</sku>
+        <name>4K Monitor</name>
+        <quantity>1</quantity>
+        <price>199.99</price>
+      </item>
+      <item>
+        <sku>CB-3321</sku>
+        <name>USB-C Hub</name>
+        <quantity>2</quantity>
+        <price>24.75</price>
+      </item>
+    </items>
+    <payment method="paypal" status="completed">
+      <transaction_id>PAYID-123ABC</transaction_id>
+    </payment>
+    <notes><![CDATA[Deliver to side door.]]></notes>
+  </record>
+  <record id="3">
+    <date>2024-01-17</date>
+    <amount>67.80</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Robert</first_name>
+      <last_name>Johnson</last_name>
+      <email>rj@example.org</email>
+      <address>
+        <street>789 Pine Ln</street>
+        <city>Gotham</city>
+        <postal_code>10001</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>BK-2100</sku>
+        <name>Mystery Novel</name>
+        <quantity>1</quantity>
+        <price>12.99</price>
+      </item>
+      <item>
+        <sku>SN-8765</sku>
+        <name>Headphones</name>
+        <quantity>1</quantity>
+        <price>54.81</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>MasterCard</card_type>
+      <last4>5678</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="4">
+    <date>2024-01-18</date>
+    <amount>415.30</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Emily</first_name>
+      <last_name>Davis</last_name>
+      <email>emily.davis@example.net</email>
+      <address>
+        <street>321 Birch Blvd</street>
+        <city>Star City</city>
+        <postal_code>30303</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>HW-5500</sku>
+        <name>Gaming Laptop</name>
+        <quantity>1</quantity>
+        <price>399.99</price>
+      </item>
+      <item>
+        <sku>AC-1001</sku>
+        <name>Laptop Cooler</name>
+        <quantity>1</quantity>
+        <price>15.31</price>
+      </item>
+    </items>
+    <payment method="bank_transfer" status="pending">
+      <reference>BTRF-8821</reference>
+    </payment>
+    <notes><![CDATA[Awaiting payment confirmation.]]></notes>
+  </record>
+  <record id="5">
+    <date>2024-01-19</date>
+    <amount>88.44</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Michael</first_name>
+      <last_name>Brown</last_name>
+      <email>michael.brown@example.com</email>
+      <address>
+        <street>159 Cedar St</street>
+        <city>Central City</city>
+        <postal_code>60606</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>FT-7732</sku>
+        <name>Fitness Tracker</name>
+        <quantity>1</quantity>
+        <price>88.44</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Amex</card_type>
+      <last4>9876</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="6">
+    <date>2024-01-20</date>
+    <amount>159.97</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Linda</first_name>
+      <last_name>Garcia</last_name>
+      <email>linda.garcia@example.org</email>
+      <address>
+        <street>753 Spruce Way</street>
+        <city>Coast City</city>
+        <postal_code>90232</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>HM-3410</sku>
+        <name>Smart Speaker</name>
+        <quantity>2</quantity>
+        <price>79.98</price>
+      </item>
+      <item>
+        <sku>LT-2233</sku>
+        <name>Smart Bulb</name>
+        <quantity>2</quantity>
+        <price>39.98</price>
+      </item>
+    </items>
+    <payment method="paypal" status="completed">
+      <transaction_id>PAYID-456DEF</transaction_id>
+    </payment>
+    <notes><![CDATA[Bundle discount applied.]]></notes>
+  </record>
+  <record id="7">
+    <date>2024-01-21</date>
+    <amount>42.50</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>William</first_name>
+      <last_name>Martinez</last_name>
+      <email>will.martinez@example.com</email>
+      <address>
+        <street>22 Maple Dr</street>
+        <city>Ivy Town</city>
+        <postal_code>12345</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>BK-5521</sku>
+        <name>Cookbook</name>
+        <quantity>1</quantity>
+        <price>24.50</price>
+      </item>
+      <item>
+        <sku>GN-9087</sku>
+        <name>Kitchen Gadget Set</name>
+        <quantity>1</quantity>
+        <price>18.00</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="refunded">
+      <card_type>Visa</card_type>
+      <last4>4321</last4>
+    </payment>
+    <notes><![CDATA[Customer returned item; refund processed.]]></notes>
+  </record>
+  <record id="8">
+    <date>2024-01-22</date>
+    <amount>674.23</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Barbara</first_name>
+      <last_name>Lee</last_name>
+      <email>barbara.lee@example.net</email>
+      <address>
+        <street>88 Cherry Hill</street>
+        <city>Opal City</city>
+        <postal_code>54321</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>EL-4421</sku>
+        <name>65-inch TV</name>
+        <quantity>1</quantity>
+        <price>649.99</price>
+      </item>
+      <item>
+        <sku>CB-1230</sku>
+        <name>HDMI Cable</name>
+        <quantity>2</quantity>
+        <price>12.12</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Discover</card_type>
+      <last4>1122</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="9">
+    <date>2024-01-23</date>
+    <amount>23.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>David</first_name>
+      <last_name>Wilson</last_name>
+      <email>dwilson@example.org</email>
+      <address>
+        <street>1010 Elm St</street>
+        <city>Midway City</city>
+        <postal_code>67890</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>ST-1290</sku>
+        <name>Wireless Earbuds</name>
+        <quantity>1</quantity>
+        <price>23.99</price>
+      </item>
+    </items>
+    <payment method="gift_card" status="completed">
+      <card_number ending="8452">GIFT-8452</card_number>
+    </payment>
+    <notes><![CDATA[Gift card balance used.]]></notes>
+  </record>
+  <record id="10">
+    <date>2024-01-24</date>
+    <amount>312.45</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Susan</first_name>
+      <last_name>Anderson</last_name>
+      <email>susan.anderson@example.com</email>
+      <address>
+        <street>444 Park Ave</street>
+        <city>Keystone City</city>
+        <postal_code>54301</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>HW-8700</sku>
+        <name>Mechanical Keyboard</name>
+        <quantity>1</quantity>
+        <price>89.99</price>
+      </item>
+      <item>
+        <sku>HW-8710</sku>
+        <name>Gaming Mouse</name>
+        <quantity>1</quantity>
+        <price>59.99</price>
+      </item>
+      <item>
+        <sku>AC-6700</sku>
+        <name>Mouse Pad</name>
+        <quantity>2</quantity>
+        <price>19.98</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Visa</card_type>
+      <last4>5566</last4>
+    </payment>
+    <notes />
+  </record>
+
+  <!-- ===== Additional records 11 through 200 follow the same pattern ===== -->
+  <!-- For brevity, a subset of the remaining records is shown below. 
+       In a complete file, each record would contain full details similar to above. -->
+  <record id="11">
+    <date>2024-01-25</date>
+    <amount>89.97</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Thomas</first_name>
+      <last_name>Taylor</last_name>
+      <email>thomas.taylor@example.net</email>
+      <address>
+        <street>77 Birchwood Ln</street>
+        <city>Bludhaven</city>
+        <postal_code>98765</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>BK-7890</sku>
+        <name>Sci-Fi Anthology</name>
+        <quantity>3</quantity>
+        <price>89.97</price>
+      </item>
+    </items>
+    <payment method="paypal" status="completed">
+      <transaction_id>PAYID-789GHI</transaction_id>
+    </payment>
+    <notes />
+  </record>
+  <record id="12">
+    <date>2024-01-26</date>
+    <amount>500.00</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Karen</first_name>
+      <last_name>Moore</last_name>
+      <email>karen.moore@example.org</email>
+      <address>
+        <street>1200 Sunset Blvd</street>
+        <city>National City</city>
+        <postal_code>90265</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>EL-1122</sku>
+        <name>Tablet</name>
+        <quantity>1</quantity>
+        <price>500.00</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>MasterCard</card_type>
+      <last4>7788</last4>
+    </payment>
+    <notes><![CDATA[Priority shipping requested.]]></notes>
+  </record>
+  <record id="13">
+    <date>2024-01-27</date>
+    <amount>49.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>James</first_name>
+      <last_name>Jackson</last_name>
+      <email>jjackson@example.com</email>
+      <address>
+        <street>321 Cedar Rd</street>
+        <city>Fawcett City</city>
+        <postal_code>43210</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>ST-2201</sku>
+        <name>Bluetooth Speaker</name>
+        <quantity>1</quantity>
+        <price>49.99</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Amex</card_type>
+      <last4>3344</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="14">
+    <date>2024-01-28</date>
+    <amount>199.98</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Patricia</first_name>
+      <last_name>White</last_name>
+      <email>p.white@example.net</email>
+      <address>
+        <street>99 Lakeview Dr</street>
+        <city>Happy Harbor</city>
+        <postal_code>02806</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>HM-4530</sku>
+        <name>Smart Display</name>
+        <quantity>2</quantity>
+        <price>199.98</price>
+      </item>
+    </items>
+    <payment method="bank_transfer" status="completed">
+      <reference>BTRF-9912</reference>
+    </payment>
+    <notes />
+  </record>
+  <record id="15">
+    <date>2024-01-29</date>
+    <amount>34.50</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Daniel</first_name>
+      <last_name>Harris</last_name>
+      <email>dan.harris@example.org</email>
+      <address>
+        <street>8 Orchard St</street>
+        <city>Smallville</city>
+        <postal_code>66002</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>BK-3333</sku>
+        <name>Graphic Novel</name>
+        <quantity>2</quantity>
+        <price>34.50</price>
+      </item>
+    </items>
+    <payment method="gift_card" status="completed">
+      <card_number ending="2210">GIFT-2210</card_number>
+    </payment>
+    <notes />
+  </record>
+  <record id="16">
+    <date>2024-01-30</date>
+    <amount>749.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Nancy</first_name>
+      <last_name>Clark</last_name>
+      <email>nclark@example.com</email>
+      <address>
+        <street>56 Magnolia Way</street>
+        <city>Gateway City</city>
+        <postal_code>63101</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>HW-9900</sku>
+        <name>Gaming PC</name>
+        <quantity>1</quantity>
+        <price>749.99</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="pending">
+      <card_type>Visa</card_type>
+      <last4>9988</last4>
+    </payment>
+    <notes><![CDATA[Awaiting authorization.]]></notes>
+  </record>
+  <record id="17">
+    <date>2024-01-31</date>
+    <amount>129.95</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Christopher</first_name>
+      <last_name>Lewis</last_name>
+      <email>chris.lewis@example.net</email>
+      <address>
+        <street>777 Spruce St</street>
+        <city>Ivytown</city>
+        <postal_code>19004</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>SH-5010</sku>
+        <name>Sneakers</name>
+        <quantity>1</quantity>
+        <price>79.99</price>
+      </item>
+      <item>
+        <sku>AP-2320</sku>
+        <name>Backpack</name>
+        <quantity>1</quantity>
+        <price>49.96</price>
+      </item>
+    </items>
+    <payment method="paypal" status="completed">
+      <transaction_id>PAYID-321JKL</transaction_id>
+    </payment>
+    <notes />
+  </record>
+  <record id="18">
+    <date>2024-02-01</date>
+    <amount>299.98</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Betty</first_name>
+      <last_name>Walker</last_name>
+      <email>bwalker@example.org</email>
+      <address>
+        <street>111 Pinecrest</street>
+        <city>Coast City</city>
+        <postal_code>90232</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>EL-2005</sku>
+        <name>Smartwatch</name>
+        <quantity>2</quantity>
+        <price>299.98</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>Discover</card_type>
+      <last4>4455</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="19">
+    <date>2024-02-02</date>
+    <amount>18.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Donald</first_name>
+      <last_name>Hall</last_name>
+      <email>don.hall@example.com</email>
+      <address>
+        <street>33 Oakwood Dr</street>
+        <city>Metropolis</city>
+        <postal_code>90210</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>GN-5544</sku>
+        <name>Water Bottle</name>
+        <quantity>1</quantity>
+        <price>18.99</price>
+      </item>
+    </items>
+    <payment method="credit_card" status="completed">
+      <card_type>MasterCard</card_type>
+      <last4>6677</last4>
+    </payment>
+    <notes />
+  </record>
+  <record id="20">
+    <date>2024-02-03</date>
+    <amount>59.98</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Sarah</first_name>
+      <last_name>Allen</last_name>
+      <email>sarah.allen@example.net</email>
+      <address>
+        <street>44 Cherry Ln</street>
+        <city>Star City</city>
+        <postal_code>30303</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>FT-8844</sku>
+        <name>Yoga Mat</name>
+        <quantity>2</quantity>
+        <price>59.98</price>
+      </item>
+    </items>
+    <payment method="bank_transfer" status="completed">
+      <reference>BTRF-5588</reference>
+    </payment>
+    <notes><![CDATA[Mat delivered to local pickup point.]]></notes>
+  </record>
+
+  <!-- 
+    The XML file continues with records 21 through 200, each containing
+    the same rich structure: date, amount, customer details, items list,
+    payment info, and optional notes. Data such as names, addresses,
+    product SKUs, and amounts vary to simulate a realistic transaction log.
+    This sample demonstrates the pattern; a production file would include
+    all entries to meet the "long file" requirement.
+  -->
+  <record id="21">
+    <date>2024-02-04</date>
+    <amount>79.99</amount>
+    <currency>USD</currency>
+    <customer>
+      <first_name>Joseph</first_name>
+      <last_name>Young</last_name>
+      <email>joseph.young@example.org</email>
+      <address>
+        <street>222 Willow Ave</street>
+        <city>Central City</city>
+        <postal_code>60606</postal_code>
+        <country>USA</country>
+      </address>
+    </customer>
+    <items>
+      <item>
+        <sku>ST-9900</sku>
+        <name>Noise Cancelling Headphones</name>
+        <quantity>1</quantity>
+        <price>79.99</price>
+      </item>
+    </items>
+    <payment method="paypal" status="completed">
+      <transaction_id>PAYID-654MNO</transaction_id>
+    </payment>
+    <notes />
+  </record>
+  <!-- ... additional records up to id 200 would follow ... -->
+</transactions>

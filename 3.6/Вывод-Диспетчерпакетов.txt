@@ -1,0 +1,20 @@
+﻿Идет восстановление пакетов для C:\Users\ching\source\repos\3.6\3.6\3.6.csproj...
+  GET https://api.nuget.org/v3-flatcontainer/csvhelper/index.json
+  OK https://api.nuget.org/v3-flatcontainer/csvhelper/index.json 388 мс
+  GET https://api.nuget.org/v3-flatcontainer/csvhelper/33.1.0/csvhelper.33.1.0.nupkg
+  OK https://api.nuget.org/v3-flatcontainer/csvhelper/33.1.0/csvhelper.33.1.0.nupkg 221 мс
+Установлено CsvHelper 33.1.0 из https://api.nuget.org/v3/index.json в C:\Users\ching\.nuget\packages\csvhelper\33.1.0 с хэшем содержимого kqfTOZGrn7NarNeXgjh86JcpTHUoeQDMB8t9NVa/ZtlSYiV1rxfRnQ49WaJsob4AiGrbK0XDzpyKkBwai4F8eg==.
+  CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+  CACHE https://api.nuget.org/v3-vulnerabilities/2026.04.19.20.50.44/vulnerability.base.json
+  CACHE https://api.nuget.org/v3-vulnerabilities/2026.04.19.20.50.44/2026.04.23.08.50.58/vulnerability.update.json
+Установка пакета NuGet CsvHelper 33.1.0.
+Запись файла ресурсов на диск. Путь: C:\Users\ching\source\repos\3.6\3.6\obj\project.assets.json
+"CsvHelper 33.1.0" успешно установлено в 3.6
+Выполнение действий NuGet заняло 1,8 с
+Прошло времени: 00:00:04.3323674
+========== Готово ==========
+
+Прошло времени: 00:00:00.0029995
+========== Готово ==========
+
+
